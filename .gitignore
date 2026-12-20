@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.ts
+*.bin
+*.sys
+*.exe
+*.dll
